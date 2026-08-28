@@ -1,0 +1,25 @@
+{
+  "name": "simple-webapp",
+  "version": "1.0.0",
+  "description": "A simple web application to test ExpressJS.",
+  "license": "ISC",
+  "author": "Sebastian Obido",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node backend/src/index.js",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "@babel/core": "^8.0.1",
+    "@babel/preset-env": "^8.0.2",
+    "babel-jest": "^30.5.0",
+    "express": "^5.2.1",
+    "jest": "^30.5.0",
+    "supertest": "^7.2.2"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "morgan": "^1.12.0"
+  }
+}
